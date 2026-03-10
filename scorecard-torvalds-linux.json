@@ -1,0 +1,46 @@
+{
+  "repository": "torvalds/linux",
+  "score": 15,
+  "max_score": 100,
+  "percentage": 15,
+  "grade": "F",
+  "color": "red",
+  "checks": {
+    "has_license": {
+      "passed": true,
+      "weight": 15,
+      "description": "Has LICENSE file"
+    },
+    "has_codeowners": {
+      "passed": false,
+      "weight": 20,
+      "description": "Has CODEOWNERS file"
+    },
+    "has_readme": {
+      "passed": false,
+      "weight": 10,
+      "description": "Has README.md"
+    },
+    "has_security_md": {
+      "passed": false,
+      "weight": 15,
+      "description": "Has SECURITY.md"
+    },
+    "branch_protection_main": {
+      "passed": false,
+      "weight": 25,
+      "description": "Main branch protected"
+    },
+    "requires_pr_reviews": {
+      "passed": false,
+      "weight": 10,
+      "description": "Requires PR reviews"
+    },
+    "signed_commits": {
+      "passed": false,
+      "weight": 5,
+      "description": "Requires signed commits"
+    }
+  },
+  "timestamp": "2026-03-10T20:17:58.533623"
+}
